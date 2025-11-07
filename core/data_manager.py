@@ -85,7 +85,7 @@ class DataManager:
         output_folder = self.outputs_path / timestamp
         output_folder.mkdir(parents=True, exist_ok=True)
         return output_folder
-
+ 
     def save_results_to_csv(self, results: List[Dict[str, Any]], output_folder: Path) -> Path:
         """
         Save evaluation results to CSV with flattened structure

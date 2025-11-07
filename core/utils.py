@@ -9,7 +9,6 @@ import re
 from typing import Any
 from pydantic import BaseModel
 
-
 def extract_json(text: str) -> dict:
     """
     Extract JSON from LLM response

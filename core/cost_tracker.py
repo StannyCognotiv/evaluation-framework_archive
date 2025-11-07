@@ -3,7 +3,7 @@ import json
 import os
 from datetime import datetime
 from typing import Dict, Any, Optional
-
+ 
 
 class CostTracker:
     """Tracks and calculates costs for LLM operations using 1M token pricing"""

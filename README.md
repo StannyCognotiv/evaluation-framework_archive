@@ -117,21 +117,3 @@ Complete LLM responses with metadata
 
 ### JSON (metadata.json)
 Cost tracking and evaluation settings
-
-## Design Principles
-
-- **Simple & Production-Ready**: Minimal complexity, maximum reliability
-- **Reusable Core**: Same framework for different evaluation types
-- **Flexible Components**: Easy to customize without touching core logic
-- **Cost Tracking**: Built-in token usage and cost monitoring
-- **Error Handling**: Automatic retries with exponential backoff
-
-## Example Use Case: Answer Quality
-
-Evaluates AI-generated complexity analyses using 4 criteria:
-- **Accuracy**: Does the rating match actual difficulty?
-- **Reasoning Quality**: Are justifications specific and evidence-based?
-- **Consistency**: Do components align logically?
-- **Completeness**: Are all relevant factors addressed?
-
-Each criterion scored 1-5 with justification and specific issues (if score < 4).

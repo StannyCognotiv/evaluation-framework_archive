@@ -16,12 +16,10 @@ The core framework expects each input JSON file to contain these **exact field n
 ### 1. `formatted_input` (required)
 - **Type:** String
 - **Purpose:** The complete input text/prompt that will be passed to the LLM evaluator
-- **Used in:** Inserted into the evaluation prompt template
 
 ### 2. `output_json` (required)
 - **Type:** Object (dictionary)
 - **Purpose:** The data/output that needs to be evaluated by the LLM
-- **Processing:** Automatically converted to formatted JSON string (with `indent=2`) before being sent to the LLM
 
 ## Framework Processing Flow
 
