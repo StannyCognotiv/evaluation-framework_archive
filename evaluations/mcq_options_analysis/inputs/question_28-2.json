@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Grammar\n**SUB-TOPIC:** Verb Tenses\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** Which sentence correctly shows the sequence of past events?\n\n**OPTIONS:**\n  A: After I finished my homework, I watched TV.\n✓ B: After I had finished my homework, I watched TV.\n  C: After I finish my homework, I watched TV.\n  D: After I was finishing my homework, I watched TV.\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'After I finished my homework, I watched TV,' using simple past tense for both actions. This indicates a misunderstanding of the past perfect tense needed to show the sequence of past events, revealing confusion about how to indicate which action occurred first."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student chose 'After I had finished my homework, I watched TV,' correctly using the past perfect tense to show the sequence of past events. This demonstrates proper understanding of how to indicate that one past action was completed before another."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'After I finish my homework, I watched TV,' incorrectly using the present tense 'finish' with the past tense 'watched.' This reveals a misunderstanding of verb tense consistency and the need to use past perfect to indicate the sequence of past events."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'After I was finishing my homework, I watched TV,' incorrectly using the past continuous tense 'was finishing.' This indicates confusion about the use of past perfect tense to show that one action was completed before another in the past."
+    }
+  }
+}

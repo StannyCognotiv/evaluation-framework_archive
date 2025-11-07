@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Statistics and Probability\n**SUB-TOPIC:** Data Analysis\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** The scores of 10 students are: 72, 85, 90, 78, 82, 88, 75, 92, 80, 86. What is the median score?\n\n**OPTIONS:**\n  A: 82\n✓ B: 83\n  C: 84\n  D: 85\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 82, likely by choosing the middle number from the unordered list. This indicates a misunderstanding of the process to find the median, which requires ordering the data set first."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly identified 83 as the median after ordering the scores and finding the average of the two middle numbers (82 and 84). This demonstrates proper understanding of how to calculate the median in an even-numbered data set."
+    },
+    "C": {
+      "category": "Overgeneralization",
+      "explanation": "Student selected 84, possibly by incorrectly averaging the two highest scores or misapplying a rule for median calculation. This reveals an overgeneralization of averaging techniques without proper application to median calculation."
+    },
+    "D": {
+      "category": "Knowledge Gap",
+      "explanation": "Student chose 85, potentially by misidentifying the highest score as the median. This suggests a lack of understanding of the median concept, confusing it with the highest value or another measure of central tendency."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Grammar\n**SUB-TOPIC:** Passive Voice\n**DIFFICULTY:** medium\n**COMPLEXITY:** knowledge\n\n**QUESTION:** Which sentence is in the passive voice?\n\n**OPTIONS:**\n  A: The teacher explains the lesson.\n✓ B: The lesson is explained by the teacher.\n  C: The teacher is explaining the lesson.\n  D: The teacher has explained the lesson.\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'The teacher explains the lesson,' which is in the active voice. This indicates a misunderstanding of passive voice construction, revealing confusion between subject performing the action versus receiving the action."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected 'The lesson is explained by the teacher,' correctly identifying the passive voice structure. This demonstrates proper understanding of how the subject receives the action in passive voice sentences."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'The teacher is explaining the lesson,' which is in the active voice. This reveals a misconception about passive voice, indicating confusion between continuous tense and passive construction."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'The teacher has explained the lesson,' which is in the active voice. This suggests a misunderstanding of passive voice, showing confusion between perfect tense and passive voice structure."
+    }
+  }
+}

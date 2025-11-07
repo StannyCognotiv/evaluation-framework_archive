@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Chemical Reactions\n**SUB-TOPIC:** Chemical Equations\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** Balance the equation: ___Al + ___O₂ → ___Al₂O₃\n\n**OPTIONS:**\n  A: 2, 3, 1\n✓ B: 4, 3, 2\n  C: 3, 2, 1\n  D: 1, 1, 1\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Application Error",
+      "explanation": "Student selected coefficients 2, 3, 1, indicating they attempted to balance the equation but misapplied the stoichiometric principles. This reveals a procedural mistake in balancing the number of atoms on both sides of the equation, showing they may not fully understand the need for equal atom counts in chemical reactions."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected coefficients 4, 3, 2, correctly balancing the equation by ensuring the number of atoms of each element is equal on both sides. This demonstrates proper understanding of stoichiometry and the principles of balancing chemical equations."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected coefficients 3, 2, 1, suggesting they misunderstood the stoichiometric relationship between reactants and products. This indicates a fundamental misunderstanding of how to balance the equation, as they did not achieve equal atom counts for each element."
+    },
+    "D": {
+      "category": "Knowledge Gap",
+      "explanation": "Student selected coefficients 1, 1, 1, indicating they might not know the basic requirement of balancing chemical equations. This suggests they lack essential knowledge about the conservation of mass and the need for equal atom counts on both sides of the equation."
+    }
+  }
+}

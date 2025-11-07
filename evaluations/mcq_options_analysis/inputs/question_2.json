@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Algebra\n**SUB-TOPIC:** Quadratic Expressions\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** If a rectangle has length (x + 3) cm and width (x - 2) cm, what is the expression for its area?\n\n**OPTIONS:**\n✓ A: x² + x - 6\n  B: x² - x + 6\n  C: x² + x + 6\n  D: x² - x - 6\n\n**CORRECT ANSWER:** A",
+  "output_json": {
+    "A": {
+      "category": "Correct",
+      "explanation": "Student multiplied (x + 3) by (x - 2) correctly to get x² + x - 6. This shows mastery of the distributive property and understanding of how to find the area of a rectangle using algebraic expressions."
+    },
+    "B": {
+      "category": "Application Error",
+      "explanation": "Student multiplied (x + 3) by (x - 2) but incorrectly combined terms to get x² - x + 6. This indicates a procedural mistake in combining like terms, suggesting they misapplied the distributive property."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student multiplied (x + 3) by (x - 2) but incorrectly added the constant terms, resulting in x² + x + 6. This reveals a misunderstanding of the distributive property, confusing addition with subtraction of constants."
+    },
+    "D": {
+      "category": "Application Error",
+      "explanation": "Student multiplied (x + 3) by (x - 2) but incorrectly combined terms to get x² - x - 6. This shows a procedural error in sign handling during distribution, indicating a lapse in attention to detail with negative numbers."
+    }
+  }
+}

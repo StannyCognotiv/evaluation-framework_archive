@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Grammar\n**SUB-TOPIC:** Conditional Sentences\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** Complete the first conditional sentence: 'If it _____ tomorrow, we will stay indoors.'\n\n**OPTIONS:**\n  A: rain\n✓ B: rains\n  C: will rain\n  D: rained\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'rain' as the verb form, likely thinking that the base form is used after 'if' in conditional sentences. This reveals a misunderstanding of the first conditional structure, which requires the present simple tense after 'if' to indicate a real possibility."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected 'rains,' correctly applying the rule that the present simple tense is used in the 'if' clause of a first conditional sentence. This demonstrates proper understanding of how to construct a first conditional sentence to express a real future possibility."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'will rain,' possibly believing that future tense is needed in both clauses of a conditional sentence. This indicates confusion about the structure of first conditional sentences, which use the present simple tense in the 'if' clause and future simple in the main clause."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'rained,' likely confusing the first conditional with the second conditional, which uses the past simple tense in the 'if' clause. This reveals a misunderstanding of conditional sentence types and their respective verb tense requirements."
+    }
+  }
+}

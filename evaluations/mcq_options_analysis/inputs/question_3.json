@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Algebra\n**SUB-TOPIC:** Functions\n**DIFFICULTY:** medium\n**COMPLEXITY:** knowledge\n\n**QUESTION:** If f(x) = 2x - 1, what is the value of f(4)?\n\n**OPTIONS:**\n  A: 6\n✓ B: 7\n  C: 8\n  D: 9\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Application Error",
+      "explanation": "Student calculated f(4) by substituting 4 into f(x) = 2x - 1, getting 2(4) - 1 = 8 - 1 = 7, but mistakenly subtracted 2 instead of 1, resulting in 6. This indicates a procedural mistake in the subtraction step, showing they misapplied the arithmetic operation needed to evaluate the function."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly substituted 4 into f(x) = 2x - 1, calculating 2(4) - 1 = 8 - 1 = 7. This demonstrates proper understanding of function evaluation and arithmetic operations."
+    },
+    "C": {
+      "category": "Application Error",
+      "explanation": "Student calculated f(4) by substituting 4 into f(x) = 2x - 1, resulting in 2(4) - 1 = 8, but neglected to subtract 1. This reveals a procedural error in completing the final subtraction step, indicating they stopped before completing the full solution."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student calculated f(4) by substituting 4 into f(x) = 2x - 1, but added 1 instead of subtracting, resulting in 2(4) + 1 = 9. This indicates a fundamental misunderstanding of the function's operation, confusing addition with subtraction in the function's definition."
+    }
+  }
+}

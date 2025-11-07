@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Mechanics\n**SUB-TOPIC:** Pressure\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** A force of 200 N is applied over an area of 4 m². What is the pressure exerted?\n\n**OPTIONS:**\n  A: 50 Pa\n  B: 800 Pa\n  C: 50 N/m²\n✓ D: Both A and C are correct\n\n**CORRECT ANSWER:** D",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student calculated pressure correctly by dividing force (200 N) by area (4 m²) to get 50 Pa. However, they may not realize that pressure can also be expressed in N/m², indicating a misunderstanding of unit equivalence in pressure measurement."
+    },
+    "B": {
+      "category": "Application Error",
+      "explanation": "Student incorrectly multiplied force (200 N) by area (4 m²) to get 800 Pa. This shows a procedural mistake where they applied the formula for pressure incorrectly, indicating a misunderstanding of how pressure is calculated as force per unit area."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student calculated pressure correctly by dividing force (200 N) by area (4 m²) to get 50 N/m². However, they may not realize that pressure is commonly expressed in pascals (Pa), indicating a misunderstanding of unit equivalence in pressure measurement."
+    },
+    "D": {
+      "category": "Correct",
+      "explanation": "Student recognized that both 50 Pa and 50 N/m² are correct expressions of pressure, demonstrating proper understanding of unit equivalence in pressure measurement. This shows mastery of the concept of pressure as force per unit area and the ability to recognize equivalent units."
+    }
+  }
+}

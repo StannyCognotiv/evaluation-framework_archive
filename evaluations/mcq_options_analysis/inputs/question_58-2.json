@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Plant Biology\n**SUB-TOPIC:** Plant Structure and Function\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** A plant placed in a dark room for several days will most likely:\n\n**OPTIONS:**\n  A: Grow faster\n  B: Produce more flowers\n✓ C: Turn yellow and weak\n  D: Develop stronger roots\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'Grow faster' likely thinking that darkness might accelerate growth. This reveals a misconception about plant biology, specifically misunderstanding that plants require light for photosynthesis and growth, not darkness."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Produce more flowers' possibly believing that darkness could increase flowering. This indicates a misunderstanding of the role of light in flowering, as light is essential for photosynthesis and energy production needed for flower development."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student chose 'Turn yellow and weak' recognizing that lack of light leads to chlorophyll breakdown and reduced photosynthesis. This demonstrates proper understanding of how plants respond to prolonged darkness, resulting in chlorosis and weakened growth."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student opted for 'Develop stronger roots' possibly assuming that darkness might encourage root growth. This overgeneralizes the idea that plants might compensate for lack of light by strengthening roots, misunderstanding that light is crucial for overall plant health and energy."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Grammar\n**SUB-TOPIC:** Verb Tenses\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** Which sentence uses the present continuous tense correctly?\n\n**OPTIONS:**\n  A: She is study for her exam.\n  B: She studying for her exam.\n✓ C: She is studying for her exam.\n  D: She are studying for her exam.\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student wrote 'She is study for her exam' by using the base form of the verb 'study' instead of the present participle 'studying'. This reveals a misunderstanding of the present continuous tense structure, indicating confusion about verb forms required for this tense."
+    },
+    "B": {
+      "category": "Knowledge Gap",
+      "explanation": "Student wrote 'She studying for her exam' by omitting the auxiliary verb 'is'. This indicates a lack of knowledge about the necessity of auxiliary verbs in forming the present continuous tense."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student wrote 'She is studying for her exam', correctly using the auxiliary verb 'is' with the present participle 'studying'. This demonstrates proper understanding of the present continuous tense structure."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student wrote 'She are studying for her exam' by using the incorrect auxiliary verb 'are' instead of 'is'. This reveals a misunderstanding of subject-verb agreement in the present continuous tense, indicating confusion about which auxiliary verb matches the singular subject 'She'."
+    }
+  }
+}

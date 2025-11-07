@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Plant Biology\n**SUB-TOPIC:** Plant Classification\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** Plants that produce seeds enclosed in fruits are called:\n\n**OPTIONS:**\n  A: Gymnosperms\n✓ B: Angiosperms\n  C: Ferns\n  D: Mosses\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Gymnosperms,' which are plants that produce seeds not enclosed in fruits. This reveals a fundamental misunderstanding of the difference between gymnosperms and angiosperms, indicating confusion about seed enclosure in plant classification."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly identified 'Angiosperms' as plants that produce seeds enclosed in fruits. This demonstrates proper understanding of plant classification and the defining characteristics of angiosperms."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'Ferns,' which are non-seed producing plants that reproduce via spores. This indicates a misconception about plant reproduction methods, confusing spore-producing plants with seed-producing ones."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Mosses,' which are non-seed producing plants that reproduce via spores. This choice shows a misunderstanding of plant reproduction, confusing non-seed bearing plants with those that produce seeds enclosed in fruits."
+    }
+  }
+}

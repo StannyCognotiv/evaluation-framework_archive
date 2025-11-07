@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Light and Optics\n**SUB-TOPIC:** Light Behavior\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** When light passes through a convex lens, parallel rays converge at:\n\n**OPTIONS:**\n  A: The center of the lens\n✓ B: The focal point\n  C: Twice the focal length\n  D: The optical center\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected the center of the lens, indicating they believe parallel rays converge at the physical center of the lens. This reveals a misunderstanding of how lenses focus light, confusing the physical structure with the optical function of a lens."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly identified the focal point as the location where parallel rays converge after passing through a convex lens. This demonstrates proper understanding of the basic principles of how lenses focus light."
+    },
+    "C": {
+      "category": "Overgeneralization",
+      "explanation": "Student chose twice the focal length, possibly overgeneralizing the concept of focal length to mean a multiple of it for convergence. This indicates a misunderstanding of the specific role of the focal point in lens optics."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected the optical center, suggesting they confuse the optical center with the focal point where convergence occurs. This reveals a fundamental misunderstanding of lens terminology and function."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Geometry\n**SUB-TOPIC:** Triangles and Quadrilaterals\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** In triangle ABC, angle A = 65° and angle B = 45°. What is the measure of angle C?\n\n**OPTIONS:**\n  A: 60°\n✓ B: 70°\n  C: 80°\n  D: 90°\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student calculated angle C as 60° by incorrectly assuming that all angles in a triangle are equal. This reveals a misconception about triangle angle sum properties, indicating they don't understand that the sum of angles in a triangle is 180° and not all angles are necessarily equal."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly calculated angle C as 70° by subtracting the sum of angles A and B (110°) from 180°. This demonstrates proper understanding of the triangle angle sum property, showing mastery of the concept that the sum of angles in a triangle is 180°."
+    },
+    "C": {
+      "category": "Application Error",
+      "explanation": "Student calculated angle C as 80° by incorrectly subtracting only one angle from 180°, likely subtracting angle A or B alone. This indicates a procedural mistake where they failed to account for both given angles in the triangle, misunderstanding the need to subtract the sum of angles A and B from 180°."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student calculated angle C as 90° by assuming the triangle is a right triangle without verifying the angle measures. This reveals an overgeneralization where they incorrectly assumed that one angle must be 90°, misunderstanding that triangles can have various angle measures."
+    }
+  }
+}

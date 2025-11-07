@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Chemical Reactions\n**SUB-TOPIC:** Types of Reactions\n**DIFFICULTY:** medium\n**COMPLEXITY:** knowledge\n\n**QUESTION:** The reaction 2H₂ + O₂ → 2H₂O is an example of:\n\n**OPTIONS:**\n  A: Decomposition reaction\n  B: Displacement reaction\n✓ C: Synthesis reaction\n  D: Neutralization reaction\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Decomposition reaction,' which involves breaking down a compound into simpler substances. This reveals a misunderstanding of reaction types, as the given reaction combines elements to form a compound, indicating confusion between synthesis and decomposition reactions."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'Displacement reaction,' which involves one element replacing another in a compound. This indicates confusion about reaction types, as the given reaction involves combining elements to form a compound, not replacing elements within compounds."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified 'Synthesis reaction,' where multiple reactants combine to form a single product. This demonstrates proper understanding of how synthesis reactions involve the formation of compounds from simpler substances."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Neutralization reaction,' which typically involves an acid and a base reacting to form water and a salt. This indicates a misunderstanding of reaction types, as the given reaction involves the synthesis of water from hydrogen and oxygen, not neutralization."
+    }
+  }
+}

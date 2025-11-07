@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Heat and Temperature\n**SUB-TOPIC:** Thermal Properties\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** A metal rod expands by 2 mm when heated from 20°C to 120°C. If the original length was 1 m, what is the coefficient of linear expansion?\n\n**OPTIONS:**\n✓ A: 2 × 10⁻⁵ /°C\n  B: 2 × 10⁻⁴ /°C\n  C: 2 × 10⁻³ /°C\n  D: 2 × 10⁻² /°C\n\n**CORRECT ANSWER:** A",
+  "output_json": {
+    "A": {
+      "category": "Correct",
+      "explanation": "Student calculated the coefficient of linear expansion by using the formula ΔL = αL₀ΔT, where ΔL = 0.002 m, L₀ = 1 m, and ΔT = 100°C, arriving at α = 2 × 10⁻⁵ /°C. This demonstrates proper understanding of the relationship between temperature change, original length, and expansion in calculating the coefficient of linear expansion."
+    },
+    "B": {
+      "category": "Application Error",
+      "explanation": "Student calculated the coefficient of linear expansion as 2 × 10⁻⁴ /°C, likely by incorrectly multiplying or dividing the change in length or temperature. This indicates a procedural mistake in applying the formula, suggesting they miscalculated the relationship between the change in length and temperature difference."
+    },
+    "C": {
+      "category": "Overgeneralization",
+      "explanation": "Student selected 2 × 10⁻³ /°C, possibly by overestimating the effect of temperature change on expansion. This reveals an overgeneralization of the expansion effect, indicating they applied the concept of thermal expansion too broadly without considering the specific values involved."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 2 × 10⁻² /°C, likely misunderstanding the scale of the coefficient of linear expansion for metals. This reflects a fundamental misconception about typical values for thermal expansion coefficients, suggesting confusion between orders of magnitude in physical constants."
+    }
+  }
+}

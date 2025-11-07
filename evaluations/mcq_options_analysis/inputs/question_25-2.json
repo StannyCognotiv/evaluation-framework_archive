@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Reading and Writing\n**SUB-TOPIC:** Text Types\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** What is the main purpose of a narrative text?\n\n**OPTIONS:**\n  A: To inform readers about facts\n✓ B: To tell a story or describe events\n  C: To persuade readers to agree with an opinion\n  D: To give instructions on how to do something\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'To inform readers about facts,' indicating they believe narrative texts are primarily factual. This reveals a misunderstanding of narrative texts, which are meant to tell stories or describe events, not to present factual information."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student chose 'To tell a story or describe events,' demonstrating an accurate understanding of the main purpose of narrative texts. This shows mastery of the concept that narratives are designed to entertain or engage readers through storytelling."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'To persuade readers to agree with an opinion,' suggesting they confuse narrative texts with persuasive texts. This indicates a misunderstanding of text types, as narratives focus on storytelling rather than persuasion."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'To give instructions on how to do something,' showing they confuse narrative texts with instructional or procedural texts. This reveals a misconception about the purpose of narratives, which is to tell stories, not provide instructions."
+    }
+  }
+}

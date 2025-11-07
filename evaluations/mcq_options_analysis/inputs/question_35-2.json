@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Heat and Temperature\n**SUB-TOPIC:** States of Matter\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** When ice melts at 0°C, the temperature remains constant because:\n\n**OPTIONS:**\n  A: No heat is being supplied\n✓ B: The heat supplied is used to break intermolecular bonds\n  C: Ice cannot absorb more heat\n  D: The process stops automatically\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose option A, indicating they believe no heat is being supplied during the melting process. This reveals a fundamental misunderstanding of phase changes, where heat is indeed supplied but used to change the state rather than increase temperature."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student chose option B, correctly identifying that the heat supplied is used to break intermolecular bonds during the melting of ice. This demonstrates proper understanding of the concept that during a phase change, energy is used to alter the state rather than change temperature."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose option C, suggesting they think ice cannot absorb more heat. This indicates a misunderstanding of the melting process, where ice absorbs heat to break bonds and transition to water, not to increase temperature."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose option D, implying they believe the process stops automatically without external influence. This shows a misconception about phase changes, where continuous heat supply is necessary to maintain the melting process until complete."
+    }
+  }
+}

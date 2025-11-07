@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Mechanics\n**SUB-TOPIC:** Motion and Forces\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** A car accelerates from rest to 20 m/s in 4 seconds. What is its acceleration?\n\n**OPTIONS:**\n  A: 4 m/s²\n✓ B: 5 m/s²\n  C: 80 m/s²\n  D: 24 m/s²\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Application Error",
+      "explanation": "Student calculated acceleration by dividing the final velocity (20 m/s) by the time (4 s) to get 4 m/s². This indicates a procedural error where they forgot to account for the initial velocity being zero, leading to incorrect application of the acceleration formula."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly calculated acceleration using the formula (final velocity - initial velocity) / time, arriving at (20 m/s - 0 m/s) / 4 s = 5 m/s². This demonstrates proper understanding of how to determine acceleration from a change in velocity over time."
+    },
+    "C": {
+      "category": "Overgeneralization",
+      "explanation": "Student multiplied the final velocity (20 m/s) by the time (4 s) to get 80 m/s². This reveals an overgeneralization error where they incorrectly applied multiplication instead of division, misunderstanding the relationship between velocity, time, and acceleration."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student may have added the final velocity (20 m/s) to the time (4 s) to get 24 m/s². This indicates a fundamental misunderstanding of the concept of acceleration, confusing it with simply adding values rather than calculating the rate of change of velocity."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Geometry\n**SUB-TOPIC:** Circle Geometry\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** A chord of length 24 cm is drawn in a circle of radius 13 cm. What is the perpendicular distance from the center to the chord?\n\n**OPTIONS:**\n  A: 3 cm\n  B: 4 cm\n✓ C: 5 cm\n  D: 6 cm\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 3 cm, likely by misunderstanding the relationship between the chord length, radius, and perpendicular distance. This reveals a misconception about the geometric properties of circles, specifically the use of the Pythagorean theorem to find the perpendicular distance from the center to the chord."
+    },
+    "B": {
+      "category": "Knowledge Gap",
+      "explanation": "Student chose 4 cm, possibly due to missing knowledge of the correct formula or method to calculate the perpendicular distance. This indicates they are unfamiliar with applying the Pythagorean theorem in the context of a circle's geometry."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified 5 cm as the perpendicular distance by applying the Pythagorean theorem to the triangle formed by the radius, half the chord, and the perpendicular distance. This demonstrates mastery of using geometric relationships in circles to solve for unknown distances."
+    },
+    "D": {
+      "category": "Application Error",
+      "explanation": "Student selected 6 cm, likely by incorrectly applying the Pythagorean theorem or miscalculating the components involved. This indicates a procedural mistake in executing the correct method, such as miscalculating the hypotenuse or leg lengths."
+    }
+  }
+}

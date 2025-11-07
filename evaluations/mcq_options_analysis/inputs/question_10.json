@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Geometry\n**SUB-TOPIC:** Triangles and Quadrilaterals\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** A parallelogram has sides of length 8 cm and 12 cm. If the height corresponding to the 12 cm base is 6 cm, what is the area?\n\n**OPTIONS:**\n  A: 48 cm²\n✓ B: 72 cm²\n  C: 96 cm²\n  D: 144 cm²\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Application Error",
+      "explanation": "Student calculated the area by multiplying the base 8 cm by the height 6 cm, arriving at 48 cm². This indicates a procedural mistake in applying the formula for the area of a parallelogram, as they used the incorrect base length."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly calculated the area by multiplying the base 12 cm by the height 6 cm, resulting in 72 cm². This demonstrates proper understanding of the formula for the area of a parallelogram, which is base times height."
+    },
+    "C": {
+      "category": "Overgeneralization",
+      "explanation": "Student multiplied both sides 8 cm and 12 cm, assuming both dimensions are needed, resulting in 96 cm². This reveals an overgeneralization error where the student incorrectly applied the formula for area, thinking both side lengths are used."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student multiplied the two side lengths 8 cm and 12 cm together, arriving at 144 cm². This shows a fundamental misunderstanding of the area formula for a parallelogram, confusing it with the formula for the area of a rectangle."
+    }
+  }
+}

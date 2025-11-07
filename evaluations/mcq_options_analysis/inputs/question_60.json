@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Human Biology\n**SUB-TOPIC:** Health and Disease\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** White blood cells are primarily responsible for:\n\n**OPTIONS:**\n  A: Carrying oxygen\n  B: Clotting blood\n✓ C: Fighting infections\n  D: Producing hormones\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Carrying oxygen' because they confused the function of white blood cells with that of red blood cells. This reveals a fundamental misunderstanding of the distinct roles of different blood cell types in the circulatory system."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'Clotting blood' by associating white blood cells with the clotting process, which is actually the function of platelets. This indicates a confusion between the roles of various components in blood, specifically mixing up white blood cells and platelets."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student selected 'Fighting infections,' demonstrating proper understanding of the primary role of white blood cells in the immune system. This shows mastery of the concept that white blood cells are essential for defending the body against pathogens."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student picked 'Producing hormones' because they incorrectly attributed an endocrine function to white blood cells. This indicates a misunderstanding of the roles of different cell types, confusing immune functions with endocrine functions."
+    }
+  }
+}

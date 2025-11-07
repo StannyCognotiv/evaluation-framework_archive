@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Speaking and Listening\n**SUB-TOPIC:** Communication Functions\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** Which response shows active listening?\n\n**OPTIONS:**\n  A: \"That's nice.\"\n✓ B: \"So you're saying that you felt disappointed when...\"\n  C: \"I don't agree with you.\"\n  D: \"Whatever.\"\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student responded with 'That's nice,' which is a vague acknowledgment rather than engaging with the speaker's message. This reveals a misconception about active listening, indicating they don't understand that it involves reflecting or paraphrasing the speaker's feelings or thoughts."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student responded with 'So you're saying that you felt disappointed when...,' which accurately reflects active listening by paraphrasing the speaker's message. This demonstrates proper understanding of active listening skills, showing mastery in engaging with and reflecting on the speaker's emotions."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student responded with 'I don't agree with you,' which focuses on disagreement rather than understanding the speaker's perspective. This indicates a misunderstanding of active listening, as it shows they confuse listening with debating or expressing personal opinions."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student responded with 'Whatever,' which dismisses the speaker's message and shows a lack of engagement. This reveals a misconception about active listening, indicating they don't grasp that it requires attentiveness and validation of the speaker's feelings."
+    }
+  }
+}

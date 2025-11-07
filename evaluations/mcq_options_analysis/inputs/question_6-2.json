@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Geometry\n**SUB-TOPIC:** Coordinate Geometry\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** What is the distance between points A(2, 3) and B(5, 7)?\n\n**OPTIONS:**\n  A: 3\n  B: 4\n✓ C: 5\n  D: 6\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student calculated the distance as 3 by subtracting the x-coordinates (5 - 2) and y-coordinates (7 - 3) separately, then choosing the larger difference. This indicates a misunderstanding of the distance formula, confusing it with a simple coordinate subtraction rather than using the Pythagorean theorem."
+    },
+    "B": {
+      "category": "Application Error",
+      "explanation": "Student calculated the distance as 4 by subtracting the x-coordinates and y-coordinates, then incorrectly adding the results without squaring and taking the square root. This shows a procedural mistake in applying the distance formula, where they failed to use the correct operations for finding the Euclidean distance."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly applied the distance formula by calculating the square root of the sum of the squares of the differences in x-coordinates (5 - 2) and y-coordinates (7 - 3), arriving at 5. This demonstrates proper understanding of the geometric concept of distance between two points on a coordinate plane."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student calculated the distance as 6 by assuming equal increments in x and y coordinates directly translate to the distance. This reveals an overgeneralization of linear relationships, mistakenly applying a direct addition approach instead of the Pythagorean theorem."
+    }
+  }
+}

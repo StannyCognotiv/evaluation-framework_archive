@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Ecology\n**SUB-TOPIC:** Environmental Issues\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** Which human activity contributes most to global warming?\n\n**OPTIONS:**\n  A: Recycling\n✓ B: Burning fossil fuels\n  C: Planting trees\n  D: Using renewable energy\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose recycling, likely thinking it reduces waste and pollution. This reveals a misunderstanding of the primary contributors to global warming, as recycling does not significantly impact greenhouse gas emissions compared to fossil fuel combustion."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected burning fossil fuels, which is the primary human activity contributing to global warming. This demonstrates an accurate understanding of how fossil fuel combustion releases significant amounts of greenhouse gases into the atmosphere."
+    },
+    "C": {
+      "category": "Overgeneralization",
+      "explanation": "Student chose planting trees, possibly believing that increasing greenery directly combats global warming. This indicates an overgeneralization of the role of trees, as while they absorb CO2, this action alone is insufficient to counteract the vast emissions from fossil fuels."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected using renewable energy, possibly thinking it directly contributes to global warming. This reveals a misunderstanding, as renewable energy sources are designed to reduce reliance on fossil fuels and decrease greenhouse gas emissions."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Fundamental Concepts\n**SUB-TOPIC:** Chemical Symbols and Formulas\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** What is the chemical formula for calcium carbonate?\n\n**OPTIONS:**\n  A: CaCO₂\n✓ B: CaCO₃\n  C: Ca₂CO₃\n  D: CaC₂O₃\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected CaCO₂, likely thinking that the subscript '2' is appropriate for the oxygen in calcium carbonate. This reveals a misunderstanding of the chemical composition of calcium carbonate, indicating confusion between different carbonate compounds."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected CaCO₃, which is the correct chemical formula for calcium carbonate. This demonstrates proper understanding of the composition of calcium carbonate, showing mastery of basic chemical formula knowledge."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected Ca₂CO₃, possibly believing that calcium needs a subscript '2' to balance the formula. This indicates a misconception about the stoichiometry of calcium carbonate, confusing it with compounds that require different ratios of elements."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected CaC₂O₃, which suggests they incorrectly added an extra carbon atom to the formula. This reveals a misunderstanding of the chemical structure of calcium carbonate, confusing it with other carbon-containing compounds."
+    }
+  }
+}

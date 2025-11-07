@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Chemical Reactions\n**SUB-TOPIC:** Types of Reactions\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, which statement is correct?\n\n**OPTIONS:**\n  A: Zinc is reduced and copper is oxidized\n✓ B: Zinc is oxidized and copper is reduced\n  C: Both metals are oxidized\n  D: Neither metal changes oxidation state\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student stated that zinc is reduced and copper is oxidized, which reverses the actual redox roles in the reaction. This indicates a fundamental misunderstanding of oxidation and reduction processes, confusing which element gains and loses electrons."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly identified that zinc is oxidized and copper is reduced, showing proper understanding of the redox reaction where zinc loses electrons and copper gains them. This demonstrates mastery of identifying oxidation and reduction in chemical reactions."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student claimed both metals are oxidized, which is impossible in a redox reaction where one substance is oxidized and another is reduced. This reveals a misconception about the nature of redox reactions, indicating confusion about electron transfer processes."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student stated that neither metal changes oxidation state, ignoring the fundamental redox nature of the reaction. This shows a lack of understanding of how oxidation states change during chemical reactions, particularly in redox processes."
+    }
+  }
+}

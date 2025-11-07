@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Human Biology\n**SUB-TOPIC:** Health and Disease\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** White blood cells are primarily responsible for:\n\n**OPTIONS:**\n  A: Carrying oxygen\n  B: Clotting blood\n✓ C: Fighting infections\n  D: Producing hormones\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected carrying oxygen, which is the primary function of red blood cells. This reveals a fundamental misunderstanding of the distinct roles of different blood cell types, confusing the function of white blood cells with that of red blood cells."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose clotting blood, which is primarily the function of platelets. This indicates a misconception about the specific functions of blood components, mistaking the role of white blood cells for that of platelets."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified fighting infections as the primary role of white blood cells. This demonstrates proper understanding of the immune function of white blood cells in the human body."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected producing hormones, which is not a function of white blood cells but rather of glands in the endocrine system. This shows a confusion between the immune system and the endocrine system, misunderstanding the roles of different cell types and systems."
+    }
+  }
+}

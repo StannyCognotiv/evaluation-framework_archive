@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Reading and Writing\n**SUB-TOPIC:** Text Types\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** In an argumentative essay, the counter-argument serves to:\n\n**OPTIONS:**\n  A: Weaken the main argument\n✓ B: Acknowledge opposing views before refuting them\n  C: Confuse the reader\n  D: Make the essay longer\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'Weaken the main argument' because they believe the counter-argument's purpose is to undermine the main argument directly. This reveals a misunderstanding of the role of counter-arguments, which is to acknowledge and then refute opposing views, not to weaken the main argument itself."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected 'Acknowledge opposing views before refuting them,' demonstrating an understanding that counter-arguments are used to show awareness of differing perspectives and to strengthen the main argument by addressing and refuting these views. This shows mastery of the concept of counter-arguments in argumentative essays."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'Confuse the reader' because they might think counter-arguments introduce complexity that could lead to confusion. This indicates a misunderstanding of the purpose of counter-arguments, which is to clarify and strengthen the argument by addressing potential objections, not to confuse."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student selected 'Make the essay longer' because they overgeneralize the idea that adding content serves to increase length rather than enhance argument quality. This suggests a misconception that the primary function of counter-arguments is to extend the essay's length rather than to engage with and refute opposing views."
+    }
+  }
+}

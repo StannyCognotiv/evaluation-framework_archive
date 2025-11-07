@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Mechanics\n**SUB-TOPIC:** Work, Energy, and Power\n**DIFFICULTY:** medium\n**COMPLEXITY:** knowledge\n\n**QUESTION:** Work is done when:\n\n**OPTIONS:**\n  A: A force is applied to an object\n  B: An object moves\n✓ C: A force is applied and the object moves in the direction of the force\n  D: Energy is stored in an object\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected that work is done when a force is applied to an object. This indicates a misunderstanding that force alone is insufficient for work; the object must also move in the direction of the force."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose that work is done when an object moves. This reveals a misconception that movement alone constitutes work, without recognizing the necessity of a force causing the movement in the same direction."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified that work is done when a force is applied and the object moves in the direction of the force. This demonstrates an accurate understanding of the conditions required for work to be done in physics."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected that work is done when energy is stored in an object. This shows confusion between the concepts of work and potential energy, as storing energy does not necessarily involve work being done."
+    }
+  }
+}

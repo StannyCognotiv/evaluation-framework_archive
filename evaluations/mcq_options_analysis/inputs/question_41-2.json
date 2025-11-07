@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Fundamental Concepts\n**SUB-TOPIC:** Atoms and Molecules\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** What is the smallest unit of an element that retains its chemical properties?\n\n**OPTIONS:**\n  A: Molecule\n✓ B: Atom\n  C: Ion\n  D: Compound\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Molecule' as the smallest unit of an element, likely thinking of molecules as fundamental building blocks. This reveals a misconception that molecules, which are combinations of atoms, can represent a single element, indicating confusion between elements and compounds."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly identified 'Atom' as the smallest unit of an element that retains its chemical properties. This demonstrates a proper understanding of atomic theory and the definition of an element at the secondary level."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'Ion' as the smallest unit of an element, possibly confusing ions with atoms. This indicates a misunderstanding that ions, which are charged particles formed from atoms, represent the fundamental unit of an element, showing a gap in understanding atomic structure."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Compound' as the smallest unit of an element, misunderstanding the nature of compounds as combinations of different elements. This reveals a fundamental misconception about the difference between elements and compounds, indicating confusion about basic chemical definitions."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Geometry\n**SUB-TOPIC:** Circle Geometry\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** A chord of length 24 cm is drawn in a circle of radius 13 cm. What is the perpendicular distance from the center to the chord?\n\n**OPTIONS:**\n  A: 3 cm\n  B: 4 cm\n✓ C: 5 cm\n  D: 6 cm\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student calculated the perpendicular distance as 3 cm by incorrectly applying the Pythagorean theorem, assuming the distance to be half of the chord length. This reveals a misunderstanding of the relationship between the radius, chord, and perpendicular distance, confusing the properties of a right triangle in a circle."
+    },
+    "B": {
+      "category": "Knowledge Gap",
+      "explanation": "Student selected 4 cm, likely guessing without applying any geometric principles or calculations. This indicates a lack of understanding of how to use the Pythagorean theorem to find the perpendicular distance from the center to the chord."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly used the Pythagorean theorem, recognizing the right triangle formed by the radius, half the chord, and the perpendicular distance, calculating it as 5 cm. This demonstrates proper understanding of the geometric relationship in a circle involving chords and perpendicular distances."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student chose 6 cm, possibly overgeneralizing the idea that the perpendicular distance should be a simple fraction of the radius or chord length. This indicates an incorrect assumption about the proportional relationships in circle geometry without proper calculation."
+    }
+  }
+}

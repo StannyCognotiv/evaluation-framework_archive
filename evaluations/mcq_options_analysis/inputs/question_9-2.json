@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Algebra\n**SUB-TOPIC:** Linear Equations and Inequalities\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** If 3(2x - 1) ≥ 2(x + 5), what is the smallest integer value of x?\n\n**OPTIONS:**\n✓ A: 3\n  B: 4\n  C: 5\n  D: 6\n\n**CORRECT ANSWER:** A",
+  "output_json": {
+    "A": {
+      "category": "Correct",
+      "explanation": "Student correctly solved the inequality 3(2x - 1) ≥ 2(x + 5) by expanding both sides to get 6x - 3 ≥ 2x + 10, then isolating x to find x ≥ 3. This demonstrates proper understanding of solving linear inequalities and identifying the smallest integer solution."
+    },
+    "B": {
+      "category": "Application Error",
+      "explanation": "Student may have correctly expanded both sides but incorrectly solved the inequality, possibly by misapplying the steps to isolate x, leading to x ≥ 4. This indicates a procedural mistake in solving inequalities, as they applied the correct method but made an error in execution."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student likely misunderstood the inequality solution process, possibly by incorrectly combining terms or misinterpreting the inequality direction, resulting in x ≥ 5. This reveals a fundamental misunderstanding of how to solve and interpret linear inequalities."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student may have overgeneralized the process of solving inequalities by assuming a larger integer solution was needed, leading to x ≥ 6. This indicates a tendency to apply rules or patterns too broadly without considering the specific requirements of the inequality."
+    }
+  }
+}

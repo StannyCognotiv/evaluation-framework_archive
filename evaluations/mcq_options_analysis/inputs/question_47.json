@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Fundamental Concepts\n**SUB-TOPIC:** Atoms and Molecules\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** An atom has 17 protons, 18 neutrons, and 18 electrons. This atom is:\n\n**OPTIONS:**\n  A: A neutral chlorine atom\n✓ B: A chloride ion (Cl⁻)\n  C: An argon atom\n  D: A chlorine isotope\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student identified the atom as a neutral chlorine atom because they matched the atomic number (17 protons) to chlorine. This reveals a misconception that neutrality is determined solely by protons, ignoring the imbalance between electrons and protons which results in an ion."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly identified the atom as a chloride ion (Cl⁻) because the presence of 17 protons and 18 electrons indicates a negative charge. This demonstrates proper understanding of how an excess of electrons over protons forms an anion."
+    },
+    "C": {
+      "category": "Knowledge Gap",
+      "explanation": "Student selected argon, likely because they saw 18 neutrons and electrons and associated it with argon's atomic number. This indicates a gap in understanding that atomic identity is defined by the number of protons, not neutrons or electrons."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student chose chlorine isotope, possibly because they recognized the element as chlorine and assumed any variation in neutrons indicates an isotope. This shows an overgeneralization of isotopic variation, not considering the electron imbalance that defines an ion."
+    }
+  }
+}

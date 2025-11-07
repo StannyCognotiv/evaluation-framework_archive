@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Mechanics\n**SUB-TOPIC:** Work, Energy, and Power\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** A 2 kg object is lifted 3 m high. What is the potential energy gained? (g = 10 m/s²)\n\n**OPTIONS:**\n  A: 6 J\n  B: 20 J\n✓ C: 60 J\n  D: 600 J\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student calculated potential energy as 2 kg multiplied by 3 m, resulting in 6 J. This reveals a misunderstanding of the potential energy formula, indicating confusion between mass and gravitational force in the calculation."
+    },
+    "B": {
+      "category": "Knowledge Gap",
+      "explanation": "Student might have calculated potential energy using only the height and gravitational acceleration, resulting in 20 J. This indicates a lack of understanding of the need to include mass in the potential energy formula."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly calculated potential energy using the formula mgh, resulting in 60 J. This demonstrates proper understanding of how to apply the potential energy formula with given values."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student calculated potential energy as 2 kg multiplied by 3 m and 10 m/s², then incorrectly multiplied by an additional factor of 10, resulting in 600 J. This indicates an overgeneralization error, where they applied an extra multiplication step not required by the formula."
+    }
+  }
+}

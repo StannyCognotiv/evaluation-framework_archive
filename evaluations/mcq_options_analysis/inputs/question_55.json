@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Ecology\n**SUB-TOPIC:** Ecosystems\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** In a food chain, which organisms are typically found at the base?\n\n**OPTIONS:**\n  A: Primary consumers\n  B: Secondary consumers\n✓ C: Producers\n  D: Decomposers\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected primary consumers, indicating they believe these organisms are at the base of the food chain. This reveals a misunderstanding of trophic levels, as primary consumers feed on producers, who are actually at the base."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose secondary consumers, suggesting they think these organisms form the base of the food chain. This demonstrates confusion about ecological roles, as secondary consumers eat primary consumers, not producers."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified producers as the organisms typically found at the base of a food chain. This shows an accurate understanding of ecological hierarchy, recognizing that producers convert energy from the sun into food."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected decomposers, indicating they think these organisms are at the base of the food chain. This reveals a misconception about ecological roles, as decomposers break down dead matter rather than form the base of energy flow."
+    }
+  }
+}

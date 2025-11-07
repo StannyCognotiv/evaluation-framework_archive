@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Light and Optics\n**SUB-TOPIC:** Light Behavior\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** A ray of light travels from air into water. Which statement is correct about the refracted ray?\n\n**OPTIONS:**\n  A: It bends away from the normal\n✓ B: It bends towards the normal\n  C: It travels in a straight line\n  D: It reflects back completely\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose the option that the ray bends away from the normal. This indicates a misunderstanding of Snell's Law, as they confuse the behavior of light moving from a less dense medium (air) to a denser medium (water), where it should bend towards the normal."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly identified that the ray bends towards the normal. This demonstrates an accurate understanding of the refraction process when light enters a denser medium like water from air."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected the option that the ray travels in a straight line. This reveals a fundamental misunderstanding of refraction, as they fail to recognize that light changes direction when passing between media of different densities."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose the option that the ray reflects back completely. This shows confusion between refraction and total internal reflection, which occurs only when light travels from a denser to a less dense medium at a specific angle."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Human Biology\n**SUB-TOPIC:** Body Systems\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** Which organ is primarily responsible for pumping blood throughout the body?\n\n**OPTIONS:**\n  A: Liver\n  B: Kidneys\n✓ C: Heart\n  D: Lungs\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected the liver as the organ responsible for pumping blood throughout the body. This indicates a fundamental misunderstanding of organ functions, confusing the liver's role in detoxification and metabolism with the heart's role in circulation."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose the kidneys as the organ responsible for pumping blood throughout the body. This reveals a misconception about the kidneys' function, confusing their role in filtering blood and producing urine with the heart's role in blood circulation."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified the heart as the organ responsible for pumping blood throughout the body. This demonstrates proper understanding of the circulatory system and the heart's primary function."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected the lungs as the organ responsible for pumping blood throughout the body. This shows confusion between the lungs' role in gas exchange and the heart's role in circulating blood."
+    }
+  }
+}

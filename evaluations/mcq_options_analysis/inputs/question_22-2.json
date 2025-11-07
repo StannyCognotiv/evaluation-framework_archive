@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Grammar\n**SUB-TOPIC:** Modal Verbs\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** Choose the most appropriate modal verb: 'You _____ wear a helmet when riding a bicycle for safety.'\n\n**OPTIONS:**\n  A: can\n✓ B: should\n  C: might\n  D: could\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Overgeneralization",
+      "explanation": "Student selected 'can' indicating permission or ability rather than obligation. This reveals an overgeneralization of modal verbs, confusing ability with advisability or necessity in safety contexts."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected 'should,' which correctly indicates advisability or obligation for safety. This demonstrates proper understanding of using modal verbs to express recommendations or duties."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'might,' suggesting a possibility rather than a recommendation or obligation. This indicates a fundamental misunderstanding of how modal verbs convey different degrees of necessity or suggestion."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student selected 'could,' implying potential ability rather than advisability. This shows an overgeneralization of modal verbs, confusing potential with advisability in contexts requiring safety recommendations."
+    }
+  }
+}

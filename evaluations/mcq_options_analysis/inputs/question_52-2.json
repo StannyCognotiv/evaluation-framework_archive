@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Human Biology\n**SUB-TOPIC:** Health and Disease\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** To prevent the spread of infectious diseases, which practice is most effective?\n\n**OPTIONS:**\n  A: Taking vitamins daily\n✓ B: Regular hand washing\n  C: Drinking more water\n  D: Getting more sleep\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected taking vitamins daily, assuming it directly prevents infectious diseases. This reveals a misunderstanding of disease prevention methods, as vitamins support overall health but do not specifically prevent infections."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected regular hand washing, which is a proven method to prevent the spread of infectious diseases. This demonstrates proper understanding of hygiene practices and their role in infection control."
+    },
+    "C": {
+      "category": "Overgeneralization",
+      "explanation": "Student chose drinking more water, believing it helps prevent infectious diseases. This indicates an overgeneralization of the benefits of hydration, which supports health but does not specifically target infection prevention."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected getting more sleep, thinking it directly prevents infectious diseases. This shows a misconception about the role of sleep, which aids in immune function but does not directly prevent infections."
+    }
+  }
+}

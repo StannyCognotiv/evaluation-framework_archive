@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Mechanics\n**SUB-TOPIC:** Motion and Forces\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** What is the SI unit for force?\n\n**OPTIONS:**\n  A: Joule (J)\n✓ B: Newton (N)\n  C: Watt (W)\n  D: Pascal (Pa)\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected Joule (J) as the SI unit for force, which is incorrect. This indicates a misunderstanding of the difference between units of energy (Joule) and force (Newton), revealing confusion about fundamental physics concepts."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly identified Newton (N) as the SI unit for force. This demonstrates proper understanding of the basic units used in mechanics and the concept of force."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose Watt (W) as the SI unit for force, which is incorrect. This reveals confusion between units of power (Watt) and force (Newton), indicating a mix-up of different physical quantities."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected Pascal (Pa) as the SI unit for force, which is incorrect. This shows a misunderstanding of the difference between units of pressure (Pascal) and force (Newton), highlighting a mix-up in related but distinct concepts."
+    }
+  }
+}

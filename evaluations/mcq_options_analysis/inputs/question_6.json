@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Geometry\n**SUB-TOPIC:** Coordinate Geometry\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** What is the distance between points A(2, 3) and B(5, 7)?\n\n**OPTIONS:**\n  A: 3\n  B: 4\n✓ C: 5\n  D: 6\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student calculated the difference between the x-coordinates (5 - 2 = 3) and assumed it was the distance. This reveals a misunderstanding of the distance formula, indicating they don't grasp that both x and y differences must be considered."
+    },
+    "B": {
+      "category": "Application Error",
+      "explanation": "Student calculated the difference between the y-coordinates (7 - 3 = 4) and assumed it was the distance. This indicates a procedural mistake where they incorrectly applied the distance formula by considering only one dimension."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly applied the distance formula, calculating √((5-2)² + (7-3)²) = √(3² + 4²) = √(9 + 16) = √25 = 5. This demonstrates proper understanding of the distance formula and its application to coordinate points."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student may have incorrectly assumed the distance is simply the sum of the differences in x and y coordinates (3 + 4 = 7, then rounded down to 6). This indicates an overgeneralization error, where they applied linear addition instead of using the Pythagorean theorem."
+    }
+  }
+}

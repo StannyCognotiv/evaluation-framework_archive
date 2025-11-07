@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Common Substances\n**SUB-TOPIC:** Water and Solutions\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** Water is considered a universal solvent because:\n\n**OPTIONS:**\n  A: It dissolves all substances\n✓ B: It dissolves many ionic and polar substances\n  C: It is found everywhere\n  D: It has no taste or smell\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Overgeneralization",
+      "explanation": "Student chose the option stating water dissolves all substances. This indicates an overgeneralization of the concept of a universal solvent, failing to recognize that water cannot dissolve non-polar substances."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected the option that water dissolves many ionic and polar substances. This demonstrates proper understanding of why water is considered a universal solvent due to its ability to dissolve a wide range of substances."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose the option that water is found everywhere. This reveals a fundamental misunderstanding of the term 'universal solvent,' confusing its widespread presence with its chemical properties."
+    },
+    "D": {
+      "category": "Knowledge Gap",
+      "explanation": "Student selected the option that water has no taste or smell. This indicates a lack of understanding of the properties that define a universal solvent, focusing on sensory characteristics rather than chemical properties."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+# Environment and secrets
+.env
+*.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude Code settings
+.claude/
+
+# Evaluation outputs (generated at runtime)
+evaluations/*/outputs/
+
+# Exclude other evaluation types - only keep mcq_options_analysis
+evaluations/answer_quality/
+evaluations/ai_grading/
+
+# Logs and temporary files
+*.log
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Reading and Writing\n**SUB-TOPIC:** Reading Skills\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** When inferring meaning from a text, a reader should:\n\n**OPTIONS:**\n  A: Only use information directly stated in the text\n✓ B: Combine textual clues with prior knowledge\n  C: Ignore the author's intended meaning\n  D: Focus only on vocabulary meanings\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose to use only information directly stated in the text, indicating they believe inference relies solely on explicit details. This reveals a misunderstanding of inference, which requires integrating both explicit information and implicit clues."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student selected combining textual clues with prior knowledge, demonstrating an understanding that inference involves synthesizing information from the text with personal experiences and knowledge. This shows mastery of the skill of drawing inferences from a text."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose to ignore the author's intended meaning, suggesting they misunderstand the role of authorial intent in interpreting texts. This indicates a misconception that inferring meaning does not require considering the author's purpose or message."
+    },
+    "D": {
+      "category": "Knowledge Gap",
+      "explanation": "Student focused only on vocabulary meanings, revealing a limited approach to inference that neglects broader contextual analysis. This suggests a gap in understanding that inferring meaning involves more than just understanding individual words."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Ecology\n**SUB-TOPIC:** Ecosystems\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** If a population of predators decreases in an ecosystem, what is the most likely effect on their prey population?\n\n**OPTIONS:**\n  A: It will also decrease\n  B: It will remain the same\n✓ C: It will increase\n  D: It will become extinct\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose that the prey population will also decrease, likely thinking that all populations are directly linked in the same direction. This reveals a misunderstanding of predator-prey dynamics, where a decrease in predators typically allows prey populations to increase due to reduced predation pressure."
+    },
+    "B": {
+      "category": "Overgeneralization",
+      "explanation": "Student selected that the prey population will remain the same, assuming that changes in predator populations do not affect prey. This indicates an overgeneralization of ecosystem stability, failing to recognize the dynamic nature of predator-prey relationships."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified that the prey population will increase, demonstrating an understanding of the inverse relationship between predator and prey populations. This shows mastery of the concept that fewer predators lead to less predation and thus a rise in prey numbers."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose that the prey population will become extinct, possibly confusing the effects of predator removal with catastrophic events. This indicates a misunderstanding of ecological balance, where the absence of predators typically results in prey population growth, not extinction."
+    }
+  }
+}

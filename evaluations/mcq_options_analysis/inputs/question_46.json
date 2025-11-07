@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Common Substances\n**SUB-TOPIC:** Acids and Bases\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** A solution has a pH of 3. This solution is:\n\n**OPTIONS:**\n  A: Strongly basic\n  B: Weakly basic\n  C: Neutral\n✓ D: Strongly acidic\n\n**CORRECT ANSWER:** D",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'strongly basic' indicating they believe a low pH value corresponds to a basic solution. This reveals a fundamental misunderstanding of the pH scale, where lower values indicate acidity, not basicity."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'weakly basic' suggesting they associate a pH of 3 with a mildly basic solution. This indicates confusion about the pH scale, as values below 7 represent acidic solutions, not basic ones."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'neutral' implying they think a pH of 3 is neutral. This shows a misunderstanding of the pH scale, where a neutral solution has a pH of 7, not 3."
+    },
+    "D": {
+      "category": "Correct",
+      "explanation": "Student correctly identified the solution as 'strongly acidic' by recognizing that a pH of 3 indicates high acidity. This demonstrates proper understanding of the pH scale, where values below 7 are acidic, with lower numbers indicating stronger acidity."
+    }
+  }
+}

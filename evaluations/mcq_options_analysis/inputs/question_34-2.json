@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Heat and Temperature\n**SUB-TOPIC:** Thermal Properties\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** The SI unit for temperature is:\n\n**OPTIONS:**\n  A: Celsius (°C)\n  B: Fahrenheit (°F)\n✓ C: Kelvin (K)\n  D: Rankine (°R)\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected Celsius (°C) as the SI unit for temperature. This indicates a fundamental misunderstanding of the SI unit system, confusing commonly used temperature scales with the standard scientific unit, Kelvin (K)."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose Fahrenheit (°F) as the SI unit for temperature. This reveals a misconception about temperature scales, mistaking a non-metric unit commonly used in the United States for the internationally recognized SI unit, Kelvin (K)."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified Kelvin (K) as the SI unit for temperature. This demonstrates proper understanding of the standard units used in scientific measurements."
+    },
+    "D": {
+      "category": "Knowledge Gap",
+      "explanation": "Student selected Rankine (°R) as the SI unit for temperature. This suggests a lack of familiarity with the Rankine scale, which is not part of the SI system, indicating a gap in knowledge about different temperature scales and their applications."
+    }
+  }
+}

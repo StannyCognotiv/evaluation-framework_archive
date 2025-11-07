@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Human Biology\n**SUB-TOPIC:** Body Systems\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** The exchange of gases (oxygen and carbon dioxide) in the lungs occurs at the:\n\n**OPTIONS:**\n  A: Bronchi\n  B: Trachea\n✓ C: Alveoli\n  D: Bronchioles\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Bronchi' as the site of gas exchange, likely due to confusing the pathways of air with the site of gas exchange. This reveals a misunderstanding of respiratory anatomy, as bronchi are air passages, not the location where oxygen and carbon dioxide are exchanged."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'Trachea' for gas exchange, possibly thinking of it as a primary respiratory structure. This indicates confusion between the function of the trachea as a conduit for air and the actual site of gas exchange, which is the alveoli."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified 'Alveoli' as the site of gas exchange, demonstrating an accurate understanding of respiratory system function. This shows mastery of the concept that alveoli are the structures where oxygen and carbon dioxide are exchanged with the blood."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Bronchioles' for gas exchange, possibly due to recognizing them as smaller airways. This indicates a misconception about the function of bronchioles, which are passageways leading to alveoli, not the site of gas exchange itself."
+    }
+  }
+}

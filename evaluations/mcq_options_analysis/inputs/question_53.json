@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Biology\n**TOPIC:** Plant Biology\n**SUB-TOPIC:** Plant Structure and Function\n**DIFFICULTY:** medium\n**COMPLEXITY:** knowledge\n\n**QUESTION:** Photosynthesis primarily occurs in which part of the plant?\n\n**OPTIONS:**\n  A: Roots\n  B: Stem\n✓ C: Leaves\n  D: Flowers\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Roots' as the site of photosynthesis, likely due to a misconception that all plant parts contribute equally to photosynthesis. This reveals a misunderstanding of plant anatomy and the specific role of leaves in photosynthesis, indicating confusion between nutrient absorption and photosynthesis processes."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'Stem' as the location for photosynthesis, possibly thinking that the stem, being a central part of the plant, plays a primary role in this process. This indicates a misconception about the function of different plant structures, confusing the transport role of the stem with the photosynthetic role of leaves."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student correctly identified 'Leaves' as the primary site of photosynthesis, demonstrating an accurate understanding of plant biology and the role of chlorophyll in capturing sunlight. This shows mastery of the concept that leaves are the main photosynthetic organs in plants."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'Flowers' as the site of photosynthesis, possibly due to the visible and prominent nature of flowers. This indicates a misunderstanding of plant function, confusing the reproductive role of flowers with the photosynthetic function of leaves."
+    }
+  }
+}

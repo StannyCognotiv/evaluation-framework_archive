@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Physics\n**TOPIC:** Light and Optics\n**SUB-TOPIC:** Light Behavior\n**DIFFICULTY:** high\n**COMPLEXITY:** High Comprehension\n\n**QUESTION:** A ray of light travels from air into water. Which statement is correct about the refracted ray?\n\n**OPTIONS:**\n  A: It bends away from the normal\n✓ B: It bends towards the normal\n  C: It travels in a straight line\n  D: It reflects back completely\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose that the ray bends away from the normal, indicating they believe light speeds up when entering a denser medium. This reveals a misunderstanding of refraction principles, where light slows down and bends towards the normal when moving from air to water."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly identified that the ray bends towards the normal, showing understanding of the refraction process when light enters a denser medium like water. This demonstrates mastery of the concept that light slows down and bends towards the normal due to a change in speed."
+    },
+    "C": {
+      "category": "Knowledge Gap",
+      "explanation": "Student selected that the ray travels in a straight line, suggesting they are unaware of the refraction phenomenon. This indicates a lack of knowledge about how light changes direction when it passes from one medium to another with different densities."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose that the ray reflects back completely, which shows confusion between reflection and refraction. This reveals a misunderstanding of the conditions under which total internal reflection occurs, which is not applicable when light travels from air into water."
+    }
+  }
+}

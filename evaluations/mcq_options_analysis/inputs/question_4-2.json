@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Geometry\n**SUB-TOPIC:** Triangles and Quadrilaterals\n**DIFFICULTY:** medium\n**COMPLEXITY:** Application\n\n**QUESTION:** In triangle ABC, angle A = 65° and angle B = 45°. What is the measure of angle C?\n\n**OPTIONS:**\n  A: 60°\n✓ B: 70°\n  C: 80°\n  D: 90°\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student calculated angle C as 60° by incorrectly assuming an equilateral triangle where all angles are equal. This reveals a misunderstanding of triangle angle sum properties, indicating confusion between different types of triangles."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly calculated angle C as 70° by using the triangle angle sum property: 180° - (65° + 45°) = 70°. This demonstrates proper understanding of the sum of angles in a triangle."
+    },
+    "C": {
+      "category": "Knowledge Gap",
+      "explanation": "Student calculated angle C as 80° by incorrectly subtracting 65° and 45° from 180° and adding an extra 10°. This indicates a gap in understanding how to properly apply the triangle angle sum rule."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student calculated angle C as 90° by assuming a right triangle without verifying the angle measures. This shows an overgeneralization of the right triangle concept, mistakenly applying it to all triangles."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Algebra\n**SUB-TOPIC:** Functions\n**DIFFICULTY:** medium\n**COMPLEXITY:** knowledge\n\n**QUESTION:** If f(x) = 2x - 1, what is the value of f(4)?\n\n**OPTIONS:**\n  A: 6\n✓ B: 7\n  C: 8\n  D: 9\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Application Error",
+      "explanation": "Student substituted 4 into the function correctly but calculated 2(4) - 1 as 6 instead of 7. This indicates a procedural mistake in arithmetic, where they incorrectly subtracted 1 from 8, revealing a lapse in basic arithmetic execution."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student substituted 4 into the function f(x) = 2x - 1 and correctly calculated 2(4) - 1 to get 7. This shows proper understanding of function evaluation and arithmetic operations."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student substituted 4 into the function but calculated 2(4) - 1 as 8, likely by ignoring the subtraction step. This reveals a misunderstanding of the function's structure, indicating confusion between multiplication and subtraction operations."
+    },
+    "D": {
+      "category": "Overgeneralization",
+      "explanation": "Student may have generalized the pattern of increasing by 2 without applying the function correctly, leading to the answer 9. This indicates an overgeneralization of arithmetic sequences without proper function evaluation."
+    }
+  }
+}

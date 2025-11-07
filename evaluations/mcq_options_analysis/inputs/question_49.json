@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Common Substances\n**SUB-TOPIC:** Water and Solutions\n**DIFFICULTY:** medium\n**COMPLEXITY:** knowledge\n\n**QUESTION:** The concentration of a solution can be expressed as:\n\n**OPTIONS:**\n  A: Mass per unit volume only\n  B: Percentage only\n  C: Molarity only\n✓ D: All of the above\n\n**CORRECT ANSWER:** D",
+  "output_json": {
+    "A": {
+      "category": "Overgeneralization",
+      "explanation": "Student selected 'Mass per unit volume only' as the way to express concentration, indicating they overgeneralized the concept to a single method. This reveals a misunderstanding that concentration can be expressed in multiple ways, not just mass per unit volume."
+    },
+    "B": {
+      "category": "Overgeneralization",
+      "explanation": "Student chose 'Percentage only' for expressing concentration, showing they applied the concept too narrowly. This indicates a misconception that percentage is the sole method for expressing concentration, missing the broader range of expressions."
+    },
+    "C": {
+      "category": "Overgeneralization",
+      "explanation": "Student selected 'Molarity only' as the expression for concentration, demonstrating an overgeneralization of this method. This suggests a gap in understanding that concentration can also be expressed in terms of mass per unit volume and percentage."
+    },
+    "D": {
+      "category": "Correct",
+      "explanation": "Student correctly chose 'All of the above', showing an understanding that concentration can be expressed in multiple ways including mass per unit volume, percentage, and molarity. This demonstrates mastery of the concept of expressing concentration through various methods."
+    }
+  }
+}

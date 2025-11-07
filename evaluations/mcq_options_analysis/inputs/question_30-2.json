@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** English\n**TOPIC:** Reading and Writing\n**SUB-TOPIC:** Reading Skills\n**DIFFICULTY:** medium\n**COMPLEXITY:** knowledge\n\n**QUESTION:** The main idea of a paragraph is usually found in the:\n\n**OPTIONS:**\n  A: First sentence only\n  B: Last sentence only\n✓ C: Topic sentence\n  D: Middle of the paragraph\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected the first sentence only, assuming it always contains the main idea. This reveals a misconception that the main idea is always presented at the beginning, ignoring that it can be located elsewhere depending on paragraph structure."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose the last sentence only, likely thinking it summarizes the main idea. This indicates a misunderstanding that the main idea is always concluded at the end, rather than being explicitly stated in the topic sentence."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student identified the topic sentence as the location of the main idea. This demonstrates proper understanding that the main idea is typically introduced in the topic sentence, setting the stage for the rest of the paragraph."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student picked the middle of the paragraph, possibly believing the main idea is developed or expanded there. This shows confusion about paragraph structure, as the main idea is usually introduced in the topic sentence, not buried in the middle."
+    }
+  }
+}

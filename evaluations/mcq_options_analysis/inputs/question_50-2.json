@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Chemistry\n**TOPIC:** Fundamental Concepts\n**SUB-TOPIC:** Chemical Symbols and Formulas\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** The chemical symbol for sodium is:\n\n**OPTIONS:**\n  A: S\n  B: So\n✓ C: Na\n  D: N\n\n**CORRECT ANSWER:** C",
+  "output_json": {
+    "A": {
+      "category": "Conceptual Error",
+      "explanation": "Student selected 'S' as the symbol for sodium, likely confusing it with sulfur, which has the symbol 'S'. This reveals a misconception where the student mixes up chemical symbols, indicating a need to reinforce the distinct symbols for different elements."
+    },
+    "B": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'So' as the symbol for sodium, possibly assuming that chemical symbols are abbreviations of the element's name. This indicates a misunderstanding of how chemical symbols are derived, as they are not always direct abbreviations of the English name."
+    },
+    "C": {
+      "category": "Correct",
+      "explanation": "Student selected 'Na' as the symbol for sodium, demonstrating proper understanding of the chemical symbols. This shows mastery of the concept of chemical symbols and their correct association with elements."
+    },
+    "D": {
+      "category": "Conceptual Error",
+      "explanation": "Student chose 'N' as the symbol for sodium, likely confusing it with nitrogen, which has the symbol 'N'. This indicates a mix-up between different elements' symbols, highlighting a need to clarify the unique symbols associated with each element."
+    }
+  }
+}

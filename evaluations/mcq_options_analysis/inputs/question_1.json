@@ -1,0 +1,21 @@
+{
+  "formatted_input": "**SUBJECT:** Mathematics\n**TOPIC:** Algebra\n**SUB-TOPIC:** Linear Equations and Inequalities\n**DIFFICULTY:** low\n**COMPLEXITY:** knowledge\n\n**QUESTION:** What is the value of x in the equation 3x + 5 = 14?\n\n**OPTIONS:**\n  A: x = 2\n✓ B: x = 3\n  C: x = 4\n  D: x = 5\n\n**CORRECT ANSWER:** B",
+  "output_json": {
+    "A": {
+      "category": "Application Error",
+      "explanation": "Student subtracted 5 from both sides correctly (3x = 9) but then divided 9 by 4 instead of 3, getting x = 2. This indicates a procedural error where they misread the coefficient or lost track of which number to divide by during the isolation step."
+    },
+    "B": {
+      "category": "Correct",
+      "explanation": "Student correctly subtracted 5 from 14 to get 9, then divided by 3 to isolate x, arriving at x = 3. This demonstrates proper understanding of inverse operations and the systematic procedure for solving linear equations."
+    },
+    "C": {
+      "category": "Conceptual Error",
+      "explanation": "Student may have subtracted 5 from 14 to get 9, but then incorrectly added 1 to the result, arriving at x = 4. This reveals a misunderstanding of the steps needed to isolate the variable, indicating confusion about the order of operations in solving equations."
+    },
+    "D": {
+      "category": "Knowledge Gap",
+      "explanation": "Student might have guessed or incorrectly manipulated the equation, arriving at x = 5 without performing the necessary operations. This suggests a lack of understanding of the basic procedure for solving linear equations, indicating they are unfamiliar with the steps required to isolate the variable."
+    }
+  }
+}
